@@ -4,6 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>MutuFestxKromosom - MUTU EDUTECH FEST 2025</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
     <style>
       * {
         margin: 0;
@@ -88,28 +92,78 @@
         width: 100%;
       }
 
-      .hero {
-        margin-top: 80px;
-        padding: 4rem 5%;
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 3rem;
-        align-items: center;
-        min-height: 90vh;
-      }
-
       .hero-content h1 {
-        font-size: 3rem;
-        margin-bottom: 1rem;
+        font-size: 3.5rem; /* Judul Acara */
+        margin-bottom: 0.5rem;
         background: linear-gradient(90deg, #00ff88, #ffeb3b);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
       }
 
       .hero-content p {
-        font-size: 1.2rem;
-        margin-bottom: 2rem;
+        font-size: 1.8rem; /* Tema Acara */
+        margin-bottom: 3rem;
         color: #a0d8ef;
+      }
+
+      .hero-image {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .hero-image img {
+        /* Style untuk tag <img> yang baru */
+        width: 80%;
+        height: auto;
+        border-radius: 15px;
+        object-fit: cover;
+        animation: none; /* Nonaktifkan animasi 'float' pada gambar */
+      }
+
+      /* Ganti seluruh blok CSS countdown-section yang lama dengan ini */
+      .countdown-section {
+        padding: 4rem 5%; /* Padding sedikit lebih besar untuk memberi ruang */
+        text-align: center;
+        background: rgba(0, 0, 0, 0.1); /* Kembali ke background asli */
+        /* Garis hijau sudah dihapus */
+      }
+
+      .countdown-wrapper {
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      .countdown-title {
+        font-size: 3rem;
+        font-weight: bold;
+        margin-bottom: 1rem;
+        color: #fff; /* Warna putih standar */
+      }
+
+      .countdown-subtitle {
+        font-size: 1.5rem;
+        margin-bottom: 2rem;
+        color: #a0d8ef; /* Warna biru muda seperti di hero */
+      }
+
+      .deadline-info {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 2rem;
+        flex-wrap: wrap; /* Agah responsive di HP */
+      }
+
+      .deadline-info span {
+        display: inline-block;
+        background: rgba(255, 235, 59, 0.1); /* Warna kuning untuk highlight */
+        padding: 0.5rem 1rem;
+        border-radius: 30px;
+        border: 1px solid #ffeb3b; /* Garis tepi kuning */
+        color: #ffeb3b; /* Teks kuning */
+        font-weight: bold;
       }
 
       .countdown {
@@ -120,12 +174,56 @@
       }
 
       .countdown-item {
-        background: rgba(0, 255, 136, 0.1);
-        border: 2px solid #00ff88;
+        background: rgba(0, 255, 136, 0.1); /* Kembali ke warna hijau asli */
+        border: 2px solid #00ff88; /* Garis hijau asli */
         border-radius: 10px;
         padding: 1rem;
         text-align: center;
-        animation: pulse 2s infinite;
+        animation: pulse 2s ease-in-out infinite; /* Animasi pulse asli */
+      }
+
+      .countdown-item span {
+        display: block;
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: #00ff88; /* Warna hijau asli */
+      }
+
+      .countdown-item p {
+        font-size: 1rem;
+        color: #fff;
+        margin-top: 0.5rem;
+        font-weight: 500;
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.05);
+        }
+      }
+
+      /* Responsif untuk tampilan HP */
+      @media (max-width: 768px) {
+        .countdown-section {
+          padding: 2rem 5%;
+        }
+        .countdown-title {
+          font-size: 2rem;
+        }
+        .countdown-subtitle {
+          font-size: 1.2rem;
+        }
+        .deadline-info {
+          flex-direction: column;
+          gap: 0.5rem;
+        }
+        .countdown-item span {
+          font-size: 2rem;
+        }
       }
 
       @keyframes pulse {
@@ -441,6 +539,174 @@
           display: none;
         }
       }
+
+      /* Modifikasi gaya hero section */
+      .hero {
+        position: relative;
+        min-height: 90vh;
+        padding: 6rem 5% 4rem 5%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+        align-items: center;
+        justify-content: space-between;
+        background: linear-gradient(
+          135deg,
+          rgba(10, 25, 47, 0.9) 0%,
+          rgba(23, 42, 69, 0.9) 50%,
+          rgba(26, 54, 93, 0.9) 100%
+        );
+      }
+
+      /* Animasi background futuristik */
+      .hero-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        overflow: hidden;
+      }
+
+      .hero-bg canvas {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+      }
+
+      /* Modifikasi gaya teks hero */
+      .hero-content {
+        max-width: 600px;
+        z-index: 1;
+      }
+
+      .hero-content h1 {
+        font-family: "Orbitron", sans-serif;
+        font-size: 3.5rem;
+        font-weight: 900;
+        margin-bottom: 1rem;
+        background: linear-gradient(90deg, #00ff88, #00d4ff, #ffeb3b);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        text-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+        letter-spacing: 1px;
+        animation: glow 2s ease-in-out infinite;
+      }
+
+      .hero-content p {
+        font-family: "Rajdhani", sans-serif;
+        font-size: 1.8rem;
+        margin-bottom: 3rem;
+        color: #a0d8ef;
+        letter-spacing: 0.5px;
+      }
+
+      /* Tombol container */
+      .btn-container {
+        display: flex;
+        gap: 1rem;
+        margin-top: 2rem;
+        flex-wrap: wrap; /* Mencegah overflow jika layar terlalu kecil */
+      }
+
+      /* Gaya umum tombol */
+      .btn-guidebook,
+      .btn-register {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 1.2rem 2.2rem; /* Padding lebih besar */
+        border: none;
+        border-radius: 50px;
+        font-family: "Rajdhani", sans-serif;
+        font-size: 1.2rem; /* Font lebih besar */
+        font-weight: bold;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        min-width: 200px; /* Lebar minimum agar seragam */
+      }
+
+      .btn-register {
+        background: linear-gradient(90deg, #00ff88, #00d4ff);
+        color: #000;
+      }
+
+      .btn-register:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 20px rgba(0, 255, 136, 0.5);
+      }
+
+      .btn-guidebook {
+        background: linear-gradient(90deg, #ff6b6b, #ffeb3b);
+        color: #000;
+      }
+
+      .btn-guidebook:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 20px rgba(255, 107, 107, 0.5);
+      }
+
+      /* Ikon untuk tombol */
+      .icon-download::before {
+        content: "⬇";
+        margin-right: 0.5rem;
+      }
+
+      .icon-register::before {
+        content: "🚀";
+        margin-right: 0.5rem;
+      }
+
+      /* Media Query untuk tampilan HP */
+      @media (max-width: 768px) {
+        .hero {
+          grid-template-columns: 1fr;
+          /* Tambahkan baris ini untuk mengatur urutan grid */
+          grid-template-areas:
+            "image"
+            "content";
+        }
+
+        .hero-image {
+          grid-area: image;
+        }
+
+        .hero-content {
+          grid-area: content;
+          text-align: center;
+        }
+
+        .hero-content h1 {
+          font-size: 2.5rem;
+        }
+
+        .hero-content p {
+          font-size: 1.4rem;
+        }
+
+        .btn-container {
+          flex-direction: row; /* Tetap horizontal */
+          justify-content: center; /* Pusatkan tombol */
+          flex-wrap: wrap; /* Biarkan melipat jika perlu */
+        }
+
+        .btn-guidebook,
+        .btn-register {
+          width: 48%; /* Lebar kurang dari setengah agar ada jarak */
+          max-width: none;
+          font-size: 1rem; /* Ukuran font sedikit lebih kecil untuk mobile */
+          padding: 1rem 1.5rem;
+        }
+
+        .hero-image img {
+          max-width: 75%;
+        }
+      }
     </style>
   </head>
   <body>
@@ -456,14 +722,47 @@
     </nav>
 
     <section id="home" class="hero">
-      <div class="hero-content">
-        <h1>CODE THE CULTURE!</h1>
-        <p>
-          National Coding Competition untuk Siswa SD & SMP yang Siap Mengubah
-          Hobi Menjadi Prestasi
-        </p>
-        <p style="font-size: 1.5rem; color: #ffeb3b">MUTU EDUTECH FEST 2025</p>
+      <div class="hero-bg">
+        <canvas id="matrix"></canvas>
+      </div>
 
+      <div class="hero-content">
+        <h1>MUTU EDUTECH FEST 2025</h1>
+        <p>National Coding Competition untuk Siswa SD & SMP</p>
+
+        <div class="btn-container">
+          <a href="#" class="btn-register">
+            <span class="icon-register"></span>
+            DAFTAR SEKARANG
+          </a>
+          <a href="#" class="btn-guidebook">
+            <span class="icon-download"></span>
+            DOWNLOAD GUIDEBOOK
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="hero.png"
+          alt="Foto Acara Mutu Edutech Fest"
+          style="width: 100%; height: auto; border-radius: 15px"
+        />
+      </div>
+    </section>
+
+    <section id="countdown-section" class="countdown-section">
+      <div class="countdown-wrapper">
+        <!-- Teks tambahan yang diminta -->
+        <h2 class="countdown-title">Pendaftaran Sedang Berlangsung</h2>
+        <br>
+        <p class="countdown-subtitle">Pendaftaran MUTU EDUTECH FEST 2025 sedang berlangsung! Segera daftar sebelum tanggal 10 Desember 2025</p>
+
+        <div class="deadline-info">
+          <span>Akhir Pendaftaran: 10 Desember 2025</span>
+        </div>
+
+        <!-- Hitung mundurnya -->
         <div class="countdown">
           <div class="countdown-item">
             <span id="days">00</span>
@@ -482,59 +781,6 @@
             <p>Detik</p>
           </div>
         </div>
-      </div>
-
-      <div class="hero-image">
-        <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" style="stop-color: #00ff88; stop-opacity: 1" />
-              <stop offset="50%" style="stop-color: #00d4ff; stop-opacity: 1" />
-              <stop
-                offset="100%"
-                style="stop-color: #ffeb3b; stop-opacity: 1"
-              />
-            </linearGradient>
-          </defs>
-          <circle
-            cx="250"
-            cy="250"
-            r="200"
-            fill="none"
-            stroke="url(#grad1)"
-            stroke-width="3"
-            opacity="0.3"
-          />
-          <circle
-            cx="250"
-            cy="250"
-            r="150"
-            fill="none"
-            stroke="url(#grad1)"
-            stroke-width="3"
-            opacity="0.5"
-          />
-          <circle cx="250" cy="250" r="100" fill="url(#grad1)" opacity="0.2" />
-          <text
-            x="250"
-            y="230"
-            font-size="80"
-            fill="#00ff88"
-            text-anchor="middle"
-            font-weight="bold"
-          >
-            &lt;/&gt;
-          </text>
-          <text
-            x="250"
-            y="290"
-            font-size="30"
-            fill="#ffeb3b"
-            text-anchor="middle"
-          >
-            CODE
-          </text>
-        </svg>
       </div>
     </section>
 
@@ -725,7 +971,7 @@
       <p>Contact: info@mutufest.com | WhatsApp: 0812-3456-7890</p>
     </footer>
 
-    <script>
+    <!-- <script>
       // Countdown Timer
       const countdownDate = new Date("December 13, 2025 00:00:00").getTime();
 
@@ -781,6 +1027,150 @@
               behavior: "smooth",
               block: "start",
             });
+          }
+        });
+      });
+    </script> -->
+    <script>
+      // Animasi background futuristik (Matrix rain effect) - MODIFIED
+      const canvas = document.getElementById("matrix");
+      const ctx = canvas.getContext("2d");
+
+      // Fungsi untuk mengatur ukuran canvas
+      const setCanvasSize = () => {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      };
+      setCanvasSize();
+
+      const matrix =
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789@#$%^&*()*&^%+-/~{[|`]}";
+      const matrixArray = matrix.split("");
+
+      const fontSize = 22;
+      let columns = canvas.width / fontSize;
+
+      const drops = [];
+      for (let x = 0; x < columns; x++) {
+        drops[x] = Math.floor((Math.random() * -canvas.height) / fontSize);
+      }
+
+      // Fungsi untuk mengisi canvas awal agar tidak kosong
+      const initializeMatrix = () => {
+        // PERUBAHAN 2: Warna background canvas menjadi biru tua
+        ctx.fillStyle = "#0a192f";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        // PERUBAHAN 3: Warna karakter menjadi cyan terang untuk kontras
+        ctx.fillStyle = "#64ffda";
+        ctx.font = fontSize + "px monospace";
+
+        for (let i = 0; i < drops.length; i++) {
+          const text =
+            matrixArray[Math.floor(Math.random() * matrixArray.length)];
+          ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+        }
+      };
+
+      // PERUBAHAN 4: Tambahkan frame counter untuk mengatur kecepatan
+      let frameCount = 0;
+
+      // Fungsi animasi utama
+      const drawMatrix = () => {
+        // Efek trail yang lebih sedikit untuk membuat jejak lebih panjang
+        ctx.fillStyle = "rgba(10, 25, 47, 0.04)";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        ctx.fillStyle = "#64ffda";
+        ctx.font = fontSize + "px monospace";
+
+        // PERUBAHAN 5: Animasi hanya diperbarui setiap 3 frame
+        if (frameCount++ % 3 === 0) {
+          for (let i = 0; i < drops.length; i++) {
+            const text =
+              matrixArray[Math.floor(Math.random() * matrixArray.length)];
+            ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+            if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+              drops[i] = 0;
+            }
+            drops[i]++;
+          }
+        }
+      };
+
+      // Menggunakan requestAnimationFrame untuk performa lebih baik
+      function animate() {
+        drawMatrix();
+        requestAnimationFrame(animate);
+      }
+
+      // Inisialisasi dan jalankan animasi
+      initializeMatrix();
+      animate();
+
+      // Resize canvas saat window diubah ukurannya
+      window.addEventListener("resize", () => {
+        setCanvasSize();
+        columns = canvas.width / fontSize;
+        for (let x = 0; x < columns; x++) {
+          drops[x] = Math.floor((Math.random() * -canvas.height) / fontSize);
+        }
+        initializeMatrix();
+      });
+
+      // --- Kode JavaScript lainnya (seperti countdown, FAQ, dll) tetap di bawah ini ---
+
+      // Countdown Timer
+      const countdownDate = new Date("December 10, 2025 00:00:00").getTime();
+      const countdown = setInterval(function () {
+        const now = new Date().getTime();
+        const distance = countdownDate - now;
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor(
+          (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+        );
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        document.getElementById("days").innerHTML = days
+          .toString()
+          .padStart(2, "0");
+        document.getElementById("hours").innerHTML = hours
+          .toString()
+          .padStart(2, "0");
+        document.getElementById("minutes").innerHTML = minutes
+          .toString()
+          .padStart(2, "0");
+        document.getElementById("seconds").innerHTML = seconds
+          .toString()
+          .padStart(2, "0");
+
+        if (distance < 0) {
+          clearInterval(countdown);
+          document.getElementById("days").innerHTML = "00";
+          document.getElementById("hours").innerHTML = "00";
+          document.getElementById("minutes").innerHTML = "00";
+          document.getElementById("seconds").innerHTML = "00";
+        }
+      }, 1000);
+
+      // FAQ Toggle
+      function toggleFaq(element) {
+        const answer = element.nextElementSibling;
+        const icon = element.querySelector("span:last-child");
+        answer.classList.toggle("active");
+        icon.textContent = answer.classList.contains("active") ? "-" : "+";
+      }
+
+      // Smooth Scroll
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
           }
         });
       });
