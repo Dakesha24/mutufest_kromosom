@@ -707,6 +707,179 @@
           max-width: 75%;
         }
       }
+
+      /* --- STYLES UNTUK SECTION ABOUT --- */
+
+      /* Paragraf Pembuka */
+      .about-intro {
+        max-width: 800px;
+        margin: 0 auto 4rem auto;
+        text-align: center;
+        padding: 0 1rem;
+      }
+
+      .about-intro p {
+        font-size: 1.2rem;
+        line-height: 1.8;
+        color: #e0e0e0;
+      }
+
+      /* Section Panggung Prestasi */
+      .prestige-stage {
+        text-align: center;
+        margin-bottom: 4rem;
+      }
+
+      .prestige-stage h2 {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+        background: linear-gradient(90deg, #00d4ff, #ffeb3b);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .prestige-stage .subtitle {
+        font-size: 1.2rem;
+        color: white;
+        margin-bottom: 2rem;
+      }
+
+      /* Container untuk dua card audience */
+      .audience-cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+
+      /* Gaya untuk masing-masing card audience */
+      .audience-card {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        border: 2px solid rgba(0, 212, 255, 0.3);
+        border-radius: 20px;
+        padding: 2rem;
+        transition: all 0.3s ease;
+        text-align: left;
+      }
+
+      .audience-card:hover {
+        transform: translateY(-10px);
+        border-color: #00d4ff;
+        box-shadow: 0 10px 30px rgba(0, 212, 255, 0.2);
+      }
+
+      .audience-card h3 {
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+        color: #00d4ff;
+        text-align: center;
+      }
+
+      .audience-card ul {
+        list-style-type: none;
+        padding-left: 0;
+      }
+
+      .audience-card li {
+        margin-bottom: 1rem;
+        color: #e0e0e0;
+        line-height: 1.6;
+        position: relative;
+        padding-left: 1.5rem;
+      }
+
+      .audience-card li::before {
+        content: "▶";
+        position: absolute;
+        left: 0;
+        top: 0;
+        color: #ffeb3b;
+        font-size: 0.8rem;
+      }
+
+      /* Section Festival */
+      .festival-section {
+        display: flex;
+        align-items: center;
+        gap: 3rem;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 1rem;
+      }
+
+      .festival-image {
+        flex: 1;
+      }
+
+      .festival-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      }
+
+      .festival-content {
+        flex: 1;
+      }
+
+      .festival-content h2 {
+        font-size: 2.2rem;
+        margin-bottom: 0.5rem;
+        background: linear-gradient(90deg, #00ff88, #00d4ff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .festival-content h3 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+        color: #ffeb3b;
+      }
+
+      .festival-content p {
+        font-size: 1.1rem;
+        line-height: 1.7;
+        margin-bottom: 1.5rem;
+        color: #e0e0e0;
+      }
+
+      .festival-content ul {
+        list-style-type: none;
+        padding-left: 0;
+      }
+
+      .festival-content li {
+        margin-bottom: 1rem;
+        color: #e0e0e0;
+        font-size: 1.1rem;
+        line-height: 1.6;
+      }
+
+      .festival-content strong {
+        color: #a0d8ef;
+      }
+
+      /* --- RESPONSIVE UNTUK MOBILE --- */
+      @media (max-width: 768px) {
+        .audience-cards {
+          grid-template-columns: 1fr;
+        }
+
+        .festival-section {
+          flex-direction: column;
+        }
+
+        .festival-content {
+          text-align: center;
+        }
+
+        .festival-content h2,
+        .festival-content h3 {
+          text-align: center;
+        }
+      }
     </style>
   </head>
   <body>
@@ -755,8 +928,11 @@
       <div class="countdown-wrapper">
         <!-- Teks tambahan yang diminta -->
         <h2 class="countdown-title">Pendaftaran Sedang Berlangsung</h2>
-        <br>
-        <p class="countdown-subtitle">Pendaftaran MUTU EDUTECH FEST 2025 sedang berlangsung! Segera daftar sebelum tanggal 10 Desember 2025</p>
+        <br />
+        <p class="countdown-subtitle">
+          Pendaftaran MUTU EDUTECH FEST 2025 sedang berlangsung! Segera daftar
+          sebelum tanggal 10 Desember 2025
+        </p>
 
         <div class="deadline-info">
           <span>Akhir Pendaftaran: 10 Desember 2025</span>
@@ -785,28 +961,97 @@
     </section>
 
     <section id="about">
-      <h2>Tentang Acara</h2>
-      <div class="about-content">
+      <!-- Paragraf Pembuka -->
+      <div class="about-intro">
+        <h2>Ini Bukan Sekadar Lomba. Ini Panggung Prestasi.</h2>
         <p>
           MUTU EDUTECH FEST 2025 menghadirkan kompetisi coding nasional yang
           dirancang khusus untuk siswa SD dan SMP. Acara ini bertujuan untuk
           mengasah kemampuan logika, kreativitas, dan problem-solving melalui
-          platform Roblox dan Scratch.
+          platform Roblox dan Scratch dalam suasana festival yang meriah dan
+          edukatif.
+        </p>
+      </div>
+
+      <!-- Section Panggung Prestasi -->
+      <div class="prestige-stage">
+        <p class="subtitle">
+          Kami merancang kompetisi ini untuk dua audiens utama:
         </p>
 
-        <div class="info-grid">
-          <div class="info-item">
-            <p><strong>📅 Tanggal</strong></p>
-            <p>13 Desember 2025</p>
+        <div class="audience-cards">
+          <div class="audience-card">
+            <h3>Untuk Ayah & Bunda</h3>
+            <ul>
+              <li>
+                Anak Anda sudah kursus coding? Hobi main Roblox atau Scratch?
+                Ini saatnya hobi dan investasi pendidikan itu diuji di panggung
+                nasional.
+              </li>
+              <li>Validasi skill anak di ajang bergengsi.</li>
+              <li>Membangun portofolio & rasa percaya diri.</li>
+              <li>Mengubah <em>screen time</em> menjadi prestasi nyata.</li>
+            </ul>
           </div>
-          <div class="info-item">
-            <p><strong>📍 Lokasi</strong></p>
-            <p>Sport Jabar Arcamanik, Bandung</p>
+
+          <div class="audience-card">
+            <h3>Untuk Guru & Kepala Sekolah</h3>
+            <ul>
+              <li>
+                Punya murid-murid berbakat di ekskul coding? Program STEAM
+                sekolah Anda butuh panggung pembuktian?
+              </li>
+              <li>Ajang prestise untuk mengharumkan nama sekolah.</li>
+              <li>Validasi efektivitas program coding & STEAM.</li>
+              <li>Memberi siswa pengalaman kompetisi nasional.</li>
+            </ul>
           </div>
-          <div class="info-item">
-            <p><strong>💰 Biaya</strong></p>
-            <p>Rp 250.000</p>
-          </div>
+        </div>
+      </div>
+
+      <!-- Section Festival -->
+      <div class="festival-section">
+        <div class="festival-image">
+          <!-- GANTI "URL_GAMBAR_ANDA" dengan link gambar festival yang sesuai -->
+          <img
+            src="https://picsum.photos/seed/edutechfestival/600/400.jpg"
+            alt="Festival Edutech"
+          />
+        </div>
+        <div class="festival-content">
+          <h3>Kenapa Lomba Ini Berbeda?</h3>
+          <p>
+            Kompetisi "Code The Culture" adalah bagian tak terpisahkan dari
+            <strong>MUTU EDUTECH FEST 2025</strong>, Festival Teknologi & Budaya
+            Nasional.
+          </p>
+          <p>
+            Artinya, sambil si jagoan fokus berkompetisi (di kategori Scratch
+            atau Roblox), Ayah Bunda dan keluarga lain tidak akan bosan
+            menunggu. Anda bisa menikmati:
+          </p>
+          <ul>
+            <li>
+              ✔ <strong>Pagelaran Budaya & Ekshibisi:</strong> Pertunjukan seni
+              dan pameran karya yang memukau.
+            </li>
+            <li>
+              ✔ <strong>Pameran STEAM:</strong> Jelajahi inovasi teknologi dan
+              sains terkini.
+            </li>
+            <li>
+              ✔ <strong>Bazaar UMKM:</strong> Nikmati beragam kuliner dan produk
+              kreatif.
+            </li>
+            <li>
+              ✔ <strong>Senam Anak Indonesia Hebat:</strong> Acara yang fun
+              untuk seluruh keluarga.
+            </li>
+          </ul>
+          <p>
+            Ini adalah agenda liburan berkualitas untuk seluruh keluarga, bukan
+            sekadar ruang tunggu lomba yang membosankan.
+          </p>
         </div>
       </div>
     </section>

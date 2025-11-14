@@ -1,0 +1,2152 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MutuFestxKromosom - MUTU EDUTECH FEST 2025</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --primary-green: #00ff88;
+        --primary-blue: #00d4ff;
+        --primary-yellow: #ffeb3b;
+        --bg-dark: #0f2027;
+        --bg-mid: #203a43;
+        --bg-light: #2c5364;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(
+          135deg,
+          var(--bg-dark) 0%,
+          var(--bg-mid) 50%,
+          var(--bg-light) 100%
+        );
+        color: #fff;
+        overflow-x: hidden;
+      }
+
+      /* Navbar */
+      .navbar {
+        background: rgba(15, 32, 39, 0.95) !important;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 4px 20px rgba(0, 255, 255, 0.1);
+      }
+
+      /* Navbar Toggler (Hamburger Menu) */
+      .navbar-toggler {
+        border: 2px solid var(--primary-green);
+        padding: 0.5rem;
+      }
+
+      .navbar-toggler:focus {
+        box-shadow: 0 0 0 0.25rem rgba(0, 255, 136, 0.25);
+      }
+
+      .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(0, 255, 136, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+        width: 1.5em;
+        height: 1.5em;
+      }
+
+      .logo {
+        font-size: 1.5rem;
+        font-weight: bold;
+        background: linear-gradient(
+          90deg,
+          var(--primary-green),
+          var(--primary-blue),
+          var(--primary-yellow)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: glow 2s ease-in-out infinite;
+      }
+
+      @keyframes glow {
+        0%,
+        100% {
+          filter: brightness(1);
+        }
+        50% {
+          filter: brightness(1.3);
+        }
+      }
+
+      .nav-link {
+        color: #fff !important;
+        position: relative;
+        transition: all 0.3s;
+      }
+
+      .nav-link:hover {
+        color: var(--primary-green) !important;
+      }
+
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: -5px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: var(--primary-green);
+        transition: width 0.3s;
+      }
+
+      .nav-link:hover::after {
+        width: 100%;
+      }
+
+      /* Hero Section */
+      .hero {
+        position: relative;
+        min-height: 100vh; /* Ubah dari 90vh menjadi 100vh */
+        padding-top: 100px;
+        padding-bottom: 80px; /* Tambahkan padding bawah */
+        background: linear-gradient(
+          135deg,
+          rgba(10, 25, 47, 0.9) 0%,
+          rgba(23, 42, 69, 0.9) 50%,
+          rgba(26, 54, 93, 0.9) 100%
+        );
+      }
+
+      .hero-bg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        min-height: 100vh;
+        z-index: -1;
+        overflow: hidden;
+      }
+
+      .hero-bg canvas {
+        width: 100% !important;
+        height: 100% !important;
+        min-height: 100vh !important;
+      }
+
+      /* Logo Partners Section */
+      .logo-partners {
+        padding: 0rem 0 1rem 0;
+        position: relative;
+        z-index: 2;
+      }
+
+      .logo-partners .row {
+        gap: 1rem; /* Mengurangi jarak antar logo */
+        justify-content: center;
+      }
+
+      .logo-partners .col-4,
+      .logo-partners .col-md-2 {
+        flex: 0 0 auto;
+        width: auto; /* Membuat lebar mengikuti konten */
+        padding: 0 0.5rem; /* Padding kecil antar logo */
+      }
+
+      .partner-logo {
+        width: 80%;
+        max-width: 120px;
+        height: auto;
+        object-fit: contain;
+        filter: brightness(1);
+        opacity: 0.9;
+        transition: all 0.3s ease;
+      }
+
+      .partner-logo:hover {
+        opacity: 1;
+        transform: scale(1.1);
+        filter: brightness(1) drop-shadow(0 0 10px rgba(0, 255, 136, 0.5));
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .logo-partners {
+          padding: 1.5rem 0 2rem 0;
+        }
+
+        .logo-partners .row {
+          gap: 0.5rem; /* Jarak lebih kecil di mobile */
+        }
+
+        .partner-logo {
+          max-width: 85px;
+        }
+      }
+
+      .hero-content h1 {
+        font-family: "Orbitron", sans-serif;
+        font-size: 3.5rem;
+        font-weight: 900;
+        background: linear-gradient(
+          90deg,
+          var(--primary-green),
+          var(--primary-blue),
+          var(--primary-yellow)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        text-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+        letter-spacing: 1px;
+        animation: glow 2s ease-in-out infinite;
+      }
+
+      .hero-content p {
+        font-family: "Rajdhani", sans-serif;
+        font-size: 1.8rem;
+        color: #a0d8ef;
+        letter-spacing: 0.5px;
+      }
+
+      .btn-register,
+      .btn-guidebook {
+        padding: 1.2rem 2.2rem;
+        border: none;
+        border-radius: 50px;
+        font-family: "Rajdhani", sans-serif;
+        font-size: 1.2rem;
+        font-weight: bold;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-block;
+        min-width: 200px;
+      }
+
+      .btn-register {
+        background: linear-gradient(
+          90deg,
+          var(--primary-green),
+          var(--primary-blue)
+        );
+        color: #000;
+      }
+
+      .btn-register:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 20px rgba(0, 255, 136, 0.5);
+        color: #000;
+      }
+
+      .btn-guidebook {
+        background: linear-gradient(90deg, #ff6b6b, var(--primary-yellow));
+        color: #000;
+      }
+
+      .btn-guidebook:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 20px rgba(255, 107, 107, 0.5);
+        color: #000;
+      }
+
+      .hero-image img {
+        width: 80%;
+        height: auto;
+        border-radius: 15px;
+        object-fit: cover;
+      }
+
+      /* Floating Scroll Button */
+      .floating-scroll-btn {
+        position: absolute;
+        bottom: 30px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 10;
+        background: rgba(0, 255, 136, 0.1);
+        border: 2px solid var(--primary-green);
+        border-radius: 50px;
+        padding: 1rem 2rem;
+        color: var(--primary-green);
+        font-family: "Rajdhani", sans-serif;
+        font-size: 1.1rem;
+        font-weight: bold;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        animation: bounce 2s infinite;
+      }
+
+      .floating-scroll-btn:hover {
+        background: rgba(0, 255, 136, 0.2);
+        transform: translateX(-50%) translateY(-5px);
+        box-shadow: 0 10px 30px rgba(0, 255, 136, 0.3);
+        color: var(--primary-green);
+      }
+
+      .floating-scroll-btn .arrow {
+        font-size: 1.5rem;
+        animation: arrowBounce 1.5s infinite;
+      }
+
+      @keyframes bounce {
+        0%,
+        20%,
+        50%,
+        80%,
+        100% {
+          transform: translateX(-50%) translateY(0);
+        }
+        40% {
+          transform: translateX(-50%) translateY(-10px);
+        }
+        60% {
+          transform: translateX(-50%) translateY(-5px);
+        }
+      }
+
+      @keyframes arrowBounce {
+        0%,
+        20%,
+        50%,
+        80%,
+        100% {
+          transform: translateY(0);
+        }
+        40% {
+          transform: translateY(5px);
+        }
+        60% {
+          transform: translateY(2px);
+        }
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .hero-content h1 {
+          font-size: 2.5rem;
+        }
+        .hero-content p {
+          font-size: 1.4rem;
+        }
+        .countdown-title {
+          font-size: 2rem;
+        }
+        .countdown-subtitle {
+          font-size: 1.2rem;
+        }
+        .countdown-item span {
+          font-size: 2rem;
+        }
+        .hero-image img {
+          max-width: 75%;
+        }
+        .floating-scroll-btn {
+          font-size: 0.9rem; /* Perkecil ukuran font */
+          padding: 0.6rem 1.2rem; /* Perkecil padding dalam tombol */
+          bottom: 20px; /* Naikkan sedikit posisi tombol dari bawah */
+        }
+
+        .hero-content {
+          text-align: center;
+        }
+
+        .btn-register,
+        .btn-guidebook {
+          font-size: 1rem;
+          padding: 1rem 1.5rem;
+          min-width: 150px;
+        }
+
+        .hero .text-center.mt-5 {
+          margin-top: 6rem !important; /* Menambah jarak atas untuk mendorong tombol ke bawah */
+        }
+      }
+
+      /* Floating Scroll Button */
+      .floating-scroll-btn {
+        position: absolute;
+        bottom: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 10;
+        background: rgba(0, 255, 136, 0.1);
+        border: 2px solid var(--primary-green);
+        border-radius: 50px;
+        padding: 1rem 2rem;
+        color: var(--primary-green);
+        font-family: "Rajdhani", sans-serif;
+        font-size: 1.1rem;
+        font-weight: bold;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        animation: bounce 2s infinite;
+      }
+
+      .floating-scroll-btn:hover {
+        background: rgba(0, 255, 136, 0.2);
+        transform: translateX(-50%) translateY(-5px);
+        box-shadow: 0 10px 30px rgba(0, 255, 136, 0.3);
+        color: var(--primary-green);
+      }
+
+      .floating-scroll-btn .arrow {
+        font-size: 1.5rem;
+        animation: arrowBounce 1.5s infinite;
+      }
+
+      @keyframes bounce {
+        0%,
+        20%,
+        50%,
+        80%,
+        100% {
+          transform: translateX(-50%) translateY(0);
+        }
+        40% {
+          transform: translateX(-50%) translateY(-10px);
+        }
+        60% {
+          transform: translateX(-50%) translateY(-5px);
+        }
+      }
+
+      @keyframes arrowBounce {
+        0%,
+        20%,
+        50%,
+        80%,
+        100% {
+          transform: translateY(0);
+        }
+        40% {
+          transform: translateY(5px);
+        }
+        60% {
+          transform: translateY(2px);
+        }
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .hero-content h1 {
+          font-size: 2.5rem;
+        }
+        .hero-content p {
+          font-size: 1.4rem;
+        }
+        .countdown-title {
+          font-size: 2rem;
+        }
+        .countdown-subtitle {
+          font-size: 1.2rem;
+        }
+        .countdown-item span {
+          font-size: 2rem;
+        }
+        .hero-image img {
+          max-width: 75%;
+        }
+        .floating-scroll-btn {
+          font-size: 1rem;
+          padding: 0.8rem 1.5rem;
+        }
+      }
+
+      /* Countdown Section */
+      .countdown-section {
+        background: rgba(0, 0, 0, 0.1);
+      }
+
+      .countdown-title {
+        font-family: "Orbitron", sans-serif; /* Font yang sama dengan hero */
+        font-size: 3rem;
+        font-weight: 900; /* Ketebalan font yang sama dengan hero */
+        background: linear-gradient(
+          /* Efek gradien yang sama dengan hero */ 90deg,
+          var(--primary-green),
+          var(--primary-blue),
+          var(--primary-yellow)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        text-shadow: 0 0 20px rgba(0, 255, 136, 0.5); /* Efek cahaya yang sama */
+        letter-spacing: 1px;
+        animation: glow 2s ease-in-out infinite; /* Animasi yang sama */
+      }
+
+      .countdown-subtitle {
+        font-size: 1.5rem;
+        color: #a0d8ef;
+      }
+
+      .deadline-info span {
+        background: rgba(255, 235, 59, 0.1);
+        padding: 0.5rem 1rem;
+        border-radius: 30px;
+        border: 1px solid var(--primary-yellow);
+        color: var(--primary-yellow);
+        font-weight: bold;
+      }
+
+      .countdown-item {
+        background: rgba(0, 255, 136, 0.1);
+        border: 2px solid var(--primary-green);
+        border-radius: 10px;
+        padding: 1rem;
+        animation: pulse 2s ease-in-out infinite;
+      }
+
+      .countdown-item span {
+        display: block;
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: var(--primary-green);
+      }
+
+      .countdown-item p {
+        font-size: 1rem;
+        color: #fff;
+        margin-top: 0.5rem;
+        font-weight: 500;
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.05);
+        }
+      }
+
+      /* Section Headers */
+      h2 {
+        font-size: 2.5rem;
+        background: linear-gradient(
+          90deg,
+          var(--primary-blue),
+          var(--primary-yellow)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      /* About Section */
+      .about-intro p {
+        font-size: 1.2rem;
+        line-height: 1.8;
+        color: #e0e0e0;
+      }
+
+      .about-intro h2 {
+        /* --- Samakan Font dan Gaya dengan Hero --- */
+        font-family: "Orbitron", sans-serif;
+        font-weight: 900;
+        background: linear-gradient(
+          90deg,
+          var(--primary-green),
+          var(--primary-blue),
+          var(--primary-yellow)
+        );
+        -webkit-background-clip: text;
+        -webkit-background-fill-color: transparent;
+        text-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+        letter-spacing: 1px;
+        animation: glow 2s ease-in-out infinite;
+
+        /* --- Atur Jarak dan Tinggi Baris untuk Menghindari Teks Terpotong --- */
+        margin-top: 2rem; /* Jarak atas */
+        margin-bottom: 2.5rem; /* Jarak bawah */
+        line-height: 1.2; /* Tambahkan tinggi baris agar tidak terpotong */
+      }
+
+      .faq-intro h2 {
+        /* --- Samakan Font dan Gaya dengan Hero --- */
+        font-family: "Orbitron", sans-serif;
+        font-weight: 900;
+        background: linear-gradient(
+          90deg,
+          var(--primary-green),
+          var(--primary-blue),
+          var(--primary-yellow)
+        );
+        -webkit-background-clip: text;
+        -webkit-background-fill-color: transparent;
+        text-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+        letter-spacing: 1px;
+        animation: glow 2s ease-in-out infinite;
+
+        /* --- Atur Jarak dan Tinggi Baris untuk Menghindari Teks Terpotong --- */
+        margin-top: 2rem; /* Jarak atas */
+        margin-bottom: 2.5rem; /* Jarak bawah */
+        line-height: 1.2; /* Tambahkan tinggi baris agar tidak terpotong */
+      }
+
+      .prestige-stage .subtitle {
+        font-size: 1.2rem;
+        color: white;
+      }
+
+      .audience-card {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        border: 2px solid rgba(0, 212, 255, 0.3);
+        border-radius: 20px;
+        padding: 2rem;
+        transition: all 0.3s ease;
+        height: 100%;
+      }
+
+      .audience-card ul {
+        text-align: left;
+      }
+
+      .audience-card:hover {
+        transform: translateY(-10px);
+        border-color: var(--primary-blue);
+        box-shadow: 0 10px 30px rgba(0, 212, 255, 0.2);
+      }
+
+      .audience-card h3 {
+        font-size: 1.8rem;
+        color: var(--primary-blue);
+      }
+
+      .audience-card ul {
+        list-style-type: none;
+        padding-left: 0;
+      }
+
+      .audience-card li {
+        color: #e0e0e0;
+        line-height: 1.6;
+        position: relative;
+        padding-left: 1.5rem;
+      }
+
+      .audience-card li::before {
+        content: "▶";
+        position: absolute;
+        left: 0;
+        top: 0;
+        color: var(--primary-yellow);
+        font-size: 0.8rem;
+      }
+
+      .festival-image img {
+        width: 100%;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      }
+
+      .festival-content h2 {
+        font-size: 2.2rem;
+        background: linear-gradient(
+          90deg,
+          var(--primary-green),
+          var(--primary-blue)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .festival-content h3 {
+        font-size: 1.5rem;
+        color: var(--primary-yellow);
+      }
+
+      .festival-content p,
+      .festival-content li {
+        font-size: 1.1rem;
+        line-height: 1.7;
+        color: #e0e0e0;
+      }
+
+      .festival-content strong {
+        color: #a0d8ef;
+      }
+
+      /* Timeline */
+
+      /* Custom background untuk timeline section */
+      #timeline {
+        background-image: url("/BG.webp");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        position: relative;
+      }
+
+      #timeline::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(
+          15,
+          32,
+          39,
+          0.85
+        ); /* Overlay semi-transparan untuk memastikan teks tetap terbaca */
+        z-index: 1;
+      }
+
+      .timeline-section {
+        position: relative;
+        z-index: 2;
+      }
+
+      .timeline-item {
+        position: relative;
+        padding-left: 70px;
+      }
+
+      .timeline-item::before {
+        content: "";
+        position: absolute;
+        left: 50px;
+        top: 30px;
+        width: 2px;
+        height: 100%;
+        background: linear-gradient(
+          180deg,
+          var(--primary-green),
+          var(--primary-blue)
+        );
+      }
+
+      .timeline-dot {
+        width: 20px;
+        height: 20px;
+        background: var(--primary-yellow);
+        border-radius: 50%;
+        border: 3px solid var(--primary-green);
+        position: absolute;
+        left: 41px;
+        top: 5px;
+        z-index: 1;
+      }
+
+      .timeline-content {
+        background: rgba(255, 255, 255, 0.05);
+        padding: 1.5rem;
+        border-radius: 10px;
+        border-left: 3px solid var(--primary-blue);
+      }
+
+      .timeline-section h2 {
+        font-family: "Orbitron", sans-serif;
+        font-weight: 900;
+        background: linear-gradient(
+          90deg,
+          var(--primary-green),
+          var(--primary-blue),
+          var(--primary-yellow)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        text-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+        letter-spacing: 1px;
+        animation: glow 2s ease-in-out infinite;
+      }
+
+      /* Section lokasi */
+
+      /* Location Section */
+      .location-section {
+        background: rgba(0, 0, 0, 0.1); /* Sama dengan countdown-section */
+        padding: 60px 0;
+      }
+
+      .location-title {
+        font-family: "Orbitron", sans-serif;
+        font-weight: 900;
+        background: linear-gradient(
+          90deg,
+          var(--primary-green),
+          var(--primary-blue),
+          var(--primary-yellow)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        text-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+        letter-spacing: 1px;
+        animation: glow 2s ease-in-out infinite;
+        margin-bottom: 30px;
+      }
+
+      .location-subtitle {
+        font-size: 1.5rem;
+        color: #a0d8ef;
+        margin-bottom: 30px;
+      }
+
+      .map-container {
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        height: 450px;
+      }
+
+      .map-container iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+
+      .location-info {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        border: 2px solid rgba(0, 212, 255, 0.3);
+        border-radius: 15px;
+        padding: 25px;
+        height: 100%;
+      }
+
+      .location-info h3 {
+        color: var(--primary-blue);
+        margin-bottom: 20px;
+        font-size: 1.5rem;
+      }
+
+      .location-info p {
+        color: #e0e0e0;
+        margin-bottom: 15px;
+        line-height: 1.6;
+      }
+
+      .location-info .address {
+        font-weight: bold;
+        color: var(--primary-yellow);
+      }
+
+      .direction-btn {
+        background: linear-gradient(
+          90deg,
+          var(--primary-green),
+          var(--primary-blue)
+        );
+        color: #000;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 50px;
+        font-size: 1rem;
+        font-weight: bold;
+        cursor: pointer;
+        transition: all 0.3s;
+        text-decoration: none;
+        display: inline-block;
+        margin-top: 15px;
+      }
+
+      .direction-btn:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 20px rgba(0, 255, 136, 0.5);
+        color: #000;
+      }
+
+      .lomba-intro h2 {
+        font-family: "Orbitron", sans-serif;
+        font-weight: 900;
+        background: linear-gradient(
+          90deg,
+          var(--primary-green),
+          var(--primary-blue),
+          var(--primary-yellow)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        text-shadow: 0 0 20px rgba(0, 255, 136, 0.5);
+        letter-spacing: 1px;
+        animation: glow 2s ease-in-out infinite;
+      }
+
+      #lomba {
+        background: rgba(0, 0, 0, 0.7);
+      }
+
+      /* Lomba Cards */
+      .card-lomba {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        border: 2px solid transparent;
+        border-radius: 20px;
+        padding: 2rem;
+        transition: all 0.3s;
+        position: relative;
+        overflow: hidden;
+        height: 100%;
+      }
+
+      .card-lomba::before {
+        content: "";
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: linear-gradient(
+          45deg,
+          transparent,
+          rgba(0, 255, 136, 0.3),
+          transparent
+        );
+        transform: rotate(45deg);
+        transition: all 0.5s;
+      }
+
+      .card-lomba:hover::before {
+        top: 100%;
+        left: 100%;
+      }
+
+      .card-lomba:hover {
+        transform: translateY(-10px);
+        border-color: var(--primary-green);
+        box-shadow: 0 10px 40px rgba(0, 255, 136, 0.3);
+      }
+
+      .card-lomba h3 {
+        font-size: 2rem;
+        color: var(--primary-green);
+      }
+
+      .card-lomba li {
+        color: #e0e0e0;
+      }
+
+      .prize {
+        background: rgba(255, 235, 59, 0.1);
+        border: 2px solid var(--primary-yellow);
+        border-radius: 10px;
+        padding: 1rem;
+      }
+
+      .prize strong {
+        color: var(--primary-yellow);
+      }
+
+      .btn-detail {
+        background: linear-gradient(
+          90deg,
+          var(--primary-green),
+          var(--primary-blue)
+        );
+        color: #000;
+        padding: 1rem 2rem;
+        border: none;
+        border-radius: 50px;
+        font-size: 1rem;
+        font-weight: bold;
+        cursor: pointer;
+        transition: all 0.3s;
+        width: 100%;
+        display: block;
+        text-decoration: none;
+      }
+
+      .btn-detail:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 20px rgba(0, 255, 136, 0.5);
+        color: #000;
+      }
+
+      .btn-secondary-custom {
+        background: linear-gradient(90deg, var(--primary-yellow), #ff6b6b);
+        color: #000;
+        padding: 1.5rem 3rem;
+        border: none;
+        border-radius: 50px;
+        font-size: 1.2rem;
+        font-weight: bold;
+        cursor: pointer;
+        transition: all 0.3s;
+        text-decoration: none;
+        display: inline-block;
+      }
+
+      .btn-secondary-custom:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 20px rgba(255, 235, 59, 0.5);
+        color: #000;
+      }
+
+      /* FAQ */
+      .faq-item {
+        background: rgba(255, 255, 255, 0.05);
+        border: 2px solid rgba(0, 212, 255, 0.3);
+        border-radius: 10px;
+        overflow: hidden;
+      }
+
+      .faq-question {
+        padding: 1.5rem;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transition: all 0.3s;
+      }
+
+      .faq-question:hover {
+        background: rgba(0, 255, 136, 0.1);
+      }
+
+      .faq-answer {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s;
+        padding: 0 1.5rem;
+      }
+
+      .faq-answer.active {
+        max-height: 500px;
+        padding: 1.5rem;
+      }
+
+      /* Custom background untuk FAQ section */
+      #faq {
+        background-image: url("/BG.webp");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        position: relative;
+      }
+
+      #faq::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(
+          15,
+          32,
+          39,
+          0.85
+        ); /* Overlay semi-transparan agar teks tetap jelas */
+        z-index: 1;
+      }
+
+      .faq-intro {
+        position: relative;
+        z-index: 2; /* Memastikan konten FAQ berada di atas overlay */
+      }
+
+      /* Footer */
+      footer {
+        background: rgba(15, 32, 39, 0.95);
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .hero-content h1 {
+          font-size: 2.5rem;
+        }
+        .hero-content p {
+          font-size: 1.4rem;
+        }
+        .countdown-title {
+          font-size: 2rem;
+        }
+        .countdown-subtitle {
+          font-size: 1.2rem;
+        }
+        .countdown-item span {
+          font-size: 2rem;
+        }
+        .hero-image img {
+          max-width: 75%;
+        }
+
+        .map-container {
+          height: 300px;
+          margin-bottom: 20px;
+        }
+
+        .location-info {
+          margin-bottom: 20px;
+        }
+      }
+
+      /* WhatsApp Floating Button */
+      .whatsapp-float {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        width: 60px;
+        height: 60px;
+        background-color: #25d366;
+        color: white;
+        border-radius: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        z-index: 100;
+        transition: all 0.3s ease, opacity 0.3s ease; /* Tambahkan transition untuk opacity */
+        animation: float-and-pulse 2.5s ease-in-out infinite;
+        opacity: 0; /* Mulai dengan tersembunyi */
+        pointer-events: none; /* Tidak bisa diklik saat tersembunyi */
+      }
+
+      .whatsapp-float.no-animation {
+        animation: none !important;
+      }
+
+      @keyframes float-and-pulse {
+        0%,
+        100% {
+          transform: translateY(0px) scale(1); /* Posisi normal, ukuran normal */
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+        40% {
+          transform: translateY(-15px) scale(1.05); /* Naik, sedikit membesar */
+          box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+        }
+        50% {
+          transform: translateY(-20px) scale(1.1); /* Puncak tertinggi, paling besar */
+          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        60% {
+          transform: translateY(-15px) scale(1.05); /* Turun, sedikit mengecil */
+          box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+        }
+        80% {
+          transform: translateY(-5px) scale(1.02); /* Mendekati normal */
+          box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+      }
+
+      .whatsapp-float:hover {
+        transform: scale(1.1);
+        background-color: #128c7e;
+      }
+
+      .whatsapp-icon {
+        color: white;
+        font-size: 30px;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      /* WhatsApp Chat Box */
+      .whatsapp-chatbox {
+        position: fixed;
+        bottom: 90px;
+        right: 20px;
+        width: 320px;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+        z-index: 100;
+        display: none;
+        flex-direction: column;
+        overflow: hidden;
+        animation: slideUp 0.3s ease;
+      }
+
+      /* WhatsApp Tooltip Bubble */
+      .whatsapp-tooltip {
+        position: absolute;
+        right: 75px;
+        bottom: 10px;
+        background-color: white;
+        color: #333;
+        padding: 12px 35px 12px 15px;
+        border-radius: 20px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        font-size: 14px;
+        font-weight: 500;
+        white-space: nowrap;
+        animation: slideIn 0.5s ease-out,
+          tooltipFloat 3s ease-in-out 0.5s infinite;
+        z-index: 99;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+      }
+
+      .whatsapp-tooltip.show {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      /* Segitiga pointer tooltip */
+      .whatsapp-tooltip::after {
+        content: "";
+        position: absolute;
+        right: -8px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 0;
+        height: 0;
+        border-left: 8px solid white;
+        border-top: 8px solid transparent;
+        border-bottom: 8px solid transparent;
+      }
+
+      /* Tombol close di tooltip */
+      .close-tooltip {
+        position: absolute;
+        right: 8px;
+        top: 50%;
+        transform: translateY(-50%);
+        background: none;
+        border: none;
+        color: #999;
+        font-size: 20px;
+        cursor: pointer;
+        padding: 0;
+        width: 20px;
+        height: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: color 0.2s;
+      }
+
+      .close-tooltip:hover {
+        color: #333;
+      }
+
+      /* Animasi slide in untuk tooltip */
+      @keyframes slideIn {
+        from {
+          opacity: 0;
+          transform: translateX(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+
+      /* Animasi float untuk tooltip */
+      @keyframes tooltipFloat {
+        0%,
+        100% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-5px);
+        }
+      }
+
+      /* Responsive untuk tooltip */
+      @media (max-width: 768px) {
+        .whatsapp-tooltip {
+          font-size: 12px;
+          padding: 10px 30px 10px 12px;
+          right: 70px;
+        }
+      }
+
+      @keyframes slideUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .chatbox-header {
+        background-color: #25d366;
+        color: white;
+        padding: 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-radius: 10px 10px 0 0;
+      }
+
+      .chatbox-header h4 {
+        margin: 0;
+        font-size: 18px;
+        font-weight: 600;
+      }
+
+      .close-chatbox {
+        background: none;
+        border: none;
+        color: white;
+        font-size: 20px;
+        cursor: pointer;
+      }
+
+      .chatbox-body {
+        padding: 15px;
+      }
+
+      .chatbox-message {
+        margin-bottom: 15px;
+      }
+
+      .chatbox-message p {
+        margin: 0;
+        color: #333;
+        font-size: 14px;
+      }
+
+      .chatbox-input {
+        display: flex;
+        flex-direction: column;
+      }
+
+      #whatsapp-message {
+        width: 100%;
+        height: 80px;
+        padding: 10px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        resize: none;
+        font-family: "Rajdhani", sans-serif;
+        font-size: 14px;
+        margin-bottom: 10px;
+      }
+
+      .send-btn {
+        background-color: #25d366;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        padding: 8px 15px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+      }
+
+      .send-btn:hover {
+        background-color: #128c7e;
+      }
+
+      /* Responsive untuk HP */
+      @media (max-width: 768px) {
+        .whatsapp-chatbox {
+          width: 280px;
+          right: 10px;
+          bottom: 80px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand logo" href="#">MutuFestxKromosom</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">Tentang</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#timeline">Timeline</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#lomba">Lomba</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero pb-5">
+      <div class="hero-bg">
+        <canvas id="matrix"></canvas>
+      </div>
+      <div class="container">
+        <!-- Logo Section -->
+        <div class="logo-partners">
+          <div class="container">
+            <div class="row justify-content-center align-items-center g-4">
+              <div
+                class="col-4 col-md-2 text-center"
+                onclick="window.open('https://kromosom.id', '_blank')"
+                style="cursor: pointer"
+              >
+                <img
+                  src="/logo-kromosom.webp"
+                  alt="Logo 1"
+                  class="partner-logo"
+                />
+              </div>
+              <div
+                class="col-4 col-md-2 text-center"
+                onclick="window.open('https://sdm7bdg.sch.id/', '_blank')"
+                style="cursor: pointer"
+              >
+                <img src="/logo-mapss.webp" alt="Logo 2" class="partner-logo" />
+              </div>
+              <div class="col-4 col-md-2 text-center">
+                <img src="/logo-mutu.webp" alt="Logo 3" class="partner-logo" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4 mb-lg-0 order-2 order-lg-1">
+            <div class="hero-content text-center text-lg-start">
+              <h1>MUTU EDUTECH FEST 2025</h1>
+              <p class="mb-4">
+                National Coding Competition untuk Siswa SD & SMP
+              </p>
+              <div
+                class="d-flex gap-3 flex-wrap justify-content-center justify-content-lg-start"
+              >
+                <a
+                  href="https://docs.google.com/forms/d/e/1FAIpQLSfLlwrBvr7LdaTlmMkVr4N3JCJdooH1s4Va6gIW9LxuapgWTQ/viewform?"
+                  class="btn-register"
+                  target="_blank"
+                >
+                  <span>🚀</span> DAFTAR SEKARANG
+                </a>
+                <a href="#" class="btn-guidebook">
+                  <span>⬇</span> DOWNLOAD GUIDEBOOK
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 text-center order-1 order-lg-2">
+            <div class="hero-image">
+              <img
+                src="hero.png"
+                alt="Foto Acara Mutu Edutech Fest"
+                class="img-fluid"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <a href="#countdown-section" class="floating-scroll-btn">
+          <span>Lihat selengkapnya</span>
+          <span class="arrow">↓</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section id="countdown-section" class="countdown-section py-5">
+      <br /><br />
+      <div class="container">
+        <div class="text-center">
+          <h2 class="countdown-title mb-4">Pendaftaran Sedang Berlangsung</h2>
+          <br />
+          <p class="countdown-subtitle mb-4">
+            Pendaftaran MUTU EDUTECH FEST 2025 sedang berlangsung! Segera daftar
+            sebelum tanggal 5 Desember 2025
+          </p>
+          <div class="deadline-info d-flex justify-content-center mb-4">
+            <span>Akhir Pendaftaran: 5 Desember 2025</span>
+          </div>
+          <div class="row g-3 mt-4">
+            <div class="col-3">
+              <div class="countdown-item">
+                <span id="days">00</span>
+                <p>Hari</p>
+              </div>
+            </div>
+            <div class="col-3">
+              <div class="countdown-item">
+                <span id="hours">00</span>
+                <p>Jam</p>
+              </div>
+            </div>
+            <div class="col-3">
+              <div class="countdown-item">
+                <span id="minutes">00</span>
+                <p>Menit</p>
+              </div>
+            </div>
+            <div class="col-3">
+              <div class="countdown-item">
+                <span id="seconds">00</span>
+                <p>Detik</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <br /><br /><br />
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+      <div class="container">
+        <div class="about-intro text-center mb-5">
+          <h2 class="mb-4">Ini Bukan Sekadar Lomba. Ini Panggung Prestasi.</h2>
+          <br /><br />
+          <p>
+            MUTU EDUTECH FEST 2025 menghadirkan kompetisi coding nasional yang
+            dirancang khusus untuk siswa SD dan SMP. Acara ini bertujuan untuk
+            mengasah kemampuan logika, kreativitas, dan problem-solving melalui
+            platform Roblox dan Scratch dalam suasana festival yang meriah dan
+            edukatif.
+          </p>
+        </div>
+
+        <div class="prestige-stage text-center mb-5">
+          <p class="subtitle mb-4">
+            Kami merancang kompetisi ini untuk dua audiens utama:
+          </p>
+          <br />
+          <div class="row g-4">
+            <div class="col-lg-6">
+              <div class="audience-card">
+                <h3 class="mb-3">Untuk Ayah & Bunda</h3>
+                <ul>
+                  <li class="mb-3">
+                    Anak Anda sudah kursus coding? Hobi main Roblox atau
+                    Scratch? Ini saatnya hobi dan investasi pendidikan itu diuji
+                    di panggung nasional.
+                  </li>
+                  <li class="mb-3">Validasi skill anak di ajang bergengsi.</li>
+                  <li class="mb-3">
+                    Membangun portofolio & rasa percaya diri.
+                  </li>
+                  <li>Mengubah <em>screen time</em> menjadi prestasi nyata.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="audience-card">
+                <h3 class="mb-3">Untuk Guru & Kepala Sekolah</h3>
+                <ul>
+                  <li class="mb-3">
+                    Punya murid-murid berbakat di ekskul coding? Program STEAM
+                    sekolah Anda butuh panggung pembuktian?
+                  </li>
+                  <li class="mb-3">
+                    Ajang prestise untuk mengharumkan nama sekolah.
+                  </li>
+                  <li class="mb-3">
+                    Validasi efektivitas program coding & STEAM.
+                  </li>
+                  <li>Memberi siswa pengalaman kompetisi nasional.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <div class="festival-image">
+              <img
+                src="/sport-jabar.png"
+                alt="Festival Edutech"
+                class="img-fluid"
+              />
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="festival-content">
+              <h3 class="mb-3">Kenapa Lomba Ini Berbeda?</h3>
+              <p>
+                Kompetisi "Code The Culture" adalah bagian tak terpisahkan dari
+                <strong>MUTU EDUTECH FEST 2025</strong>, Festival Teknologi &
+                Budaya Nasional.
+              </p>
+              <p>
+                Artinya, sambil si jagoan fokus berkompetisi (di kategori
+                Scratch atau Roblox), Ayah Bunda dan keluarga lain tidak akan
+                bosan menunggu. Anda bisa menikmati:
+              </p>
+              <ul class="list-unstyled">
+                <li class="mb-2">
+                  ✔ <strong>Pagelaran Budaya & Ekshibisi:</strong> Pertunjukan
+                  seni dan pameran karya yang memukau.
+                </li>
+                <li class="mb-2">
+                  ✔ <strong>Pameran STEAM:</strong> Jelajahi inovasi teknologi
+                  dan sains terkini.
+                </li>
+                <li class="mb-2">
+                  ✔ <strong>Bazaar UMKM:</strong> Nikmati beragam kuliner dan
+                  produk kreatif.
+                </li>
+                <li class="mb-2">
+                  ✔ <strong>Senam Anak Indonesia Hebat:</strong> Acara yang fun
+                  untuk seluruh keluarga.
+                </li>
+              </ul>
+              <p>
+                Ini adalah agenda liburan berkualitas untuk seluruh keluarga,
+                bukan sekadar ruang tunggu lomba yang membosankan.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location-section py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="location-title">Lokasi Acara</h2>
+        </div>
+
+        <div class="row align-items-center">
+          <div class="col-lg-8 mb-4 mb-lg-0">
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.821957842236!2d107.67235771277513!3d-6.911371693170696!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68dd5bbfdf85a1%3A0x5d6549cd3c873aa3!2sSPORT%20Jabar%20Arcamanik!5e0!3m2!1sen!2sid!4v1678886400000!5m2!1sen!2sid"
+                width="600"
+                height="450"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="location-info">
+              <h3>📍 Sport Jabar Arcamanik</h3>
+              <p class="address">
+                Jl. Sukawangi No.II, Pasir Impun, Kec. Mandalajati, Kota
+                Bandung, Jawa Barat 40195
+              </p>
+              <p>
+                MUTU EDUTECH FEST 2025 akan diselenggarakan di Sport Jabar
+                Arcamanik, fasilitas olahraga modern yang terletak di Bandung.
+              </p>
+              <p>
+                Lokasi ini mudah diakses dengan transportasi umum dan tersedia
+                area parkir yang luas untuk peserta.
+              </p>
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=Sport+Jabar+Arcamanik,Jl.+Sukawangi+No.II,Pasir+Impun,Kec.+Mandalajati,Kota+Bandung,Jawa+Barat+40195"
+                target="_blank"
+                class="direction-btn"
+              >
+                <span>🧭</span> Dapatkan Petunjuk Arah
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="py-5">
+      <br /><br />
+      <div class="timeline-section container">
+        <h2 class="text-center mb-5">Timeline Acara</h2>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="timeline-item mb-4">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h3>Pendaftaran Dibuka</h3>
+                <p>12 November - 5 Desember 2025</p>
+              </div>
+            </div>
+            <div class="timeline-item mb-4">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h3>Technical Meeting</h3>
+                <p>11 Desember 2025 (Online)</p>
+              </div>
+            </div>
+            <div class="timeline-item mb-4">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h3>Hari Kompetisi</h3>
+                <p>13 Desember 2025</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h3>Pengumuman Pemenang</h3>
+                <p>13 Desember 2025 (Setelah kompetisi)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lomba Section -->
+    <section id="lomba" class="py-5">
+      <br /><br />
+      <div class="lomba-intro container">
+        <h2 class="text-center mb-5">Kategori Lomba</h2>
+        <div class="row g-4 mb-5">
+          <div class="col-lg-6">
+            <div class="card-lomba">
+              <h3 class="mb-3">🎮 Roblox</h3>
+              <p>
+                Untuk siswa SD dan SMP - Buat game interaktif menggunakan Roblox
+                Studio
+              </p>
+              <ul>
+                <li>Tema: Culture & Technology</li>
+                <li>Waktu: 2 jam</li>
+                <li>Individu</li>
+              </ul>
+              <a href="#" class="btn-detail">Lihat Detail</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="card-lomba">
+              <h3 class="mb-3">🐱 Scratch</h3>
+              <p>Untuk siswa SD - Ciptakan animasi dan game dengan Scratch</p>
+              <ul>
+                <li>Tema: Culture & Technology</li>
+                <li>Waktu: 2 jam</li>
+                <li>Individu</li>
+              </ul>
+              <a href="#" class="btn-detail">Lihat Detail</a>
+            </div>
+          </div>
+        </div>
+        <div class="text-center">
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSfLlwrBvr7LdaTlmMkVr4N3JCJdooH1s4Va6gIW9LxuapgWTQ/viewform?"
+            target="_blank"
+            class="btn-secondary-custom"
+            >DAFTAR SEKARANG!</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-5">
+      <div class="faq-intro container">
+        <h2 class="text-center mb-5">FAQ</h2>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="faq-item mb-3">
+              <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Siapa yang bisa mengikuti lomba ini?</span>
+                <span>+</span>
+              </div>
+              <div class="faq-answer">
+                <p>Lomba ini terbuka untuk siswa SD dan SMP se-Indonesia.</p>
+              </div>
+            </div>
+            <div class="faq-item mb-3">
+              <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Apakah boleh mendaftar secara individu?</span>
+                <span>+</span>
+              </div>
+              <div class="faq-answer">
+                <p>Ya, lomba ini untuk individu</p>
+              </div>
+            </div>
+            <div class="faq-item mb-3">
+              <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Apa yang perlu disiapkan?</span>
+                <span>+</span>
+              </div>
+              <div class="faq-answer">
+                <p>
+                  Peserta perlu membawa laptop sendiri dengan software Roblox
+                  Studio atau Scratch yang sudah terinstall, Charger Laptop, dan
+                  Meja Lipat.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item mb-3">
+              <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Bagaimana cara pembayaran?</span>
+                <span>+</span>
+              </div>
+              <div class="faq-answer">
+                <p>
+                  Detail pembayaran akan diberikan setelah mengisi formulir
+                  pendaftaran. Transfer ke rekening yang tertera dan upload
+                  bukti pembayaran.
+                </p>
+              </div>
+            </div>
+            <div class="faq-item mb-3">
+              <div class="faq-question" onclick="toggleFaq(this)">
+                <span>Apakah ada fasilitas yang disediakan?</span>
+                <span>+</span>
+              </div>
+              <div class="faq-answer">
+                <p>
+                  Ya, panitia menyediakan WiFi, snack, makan siang, goodie bag,
+                  dan e-sertifikat untuk semua peserta.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="whatsapp-float" id="whatsapp-float">
+      <!-- Bubble Chat Tooltip -->
+      <div class="whatsapp-tooltip" id="whatsapp-tooltip">
+        Ada yang bisa kami bantu?
+        <button class="close-tooltip" id="close-tooltip">&times;</button>
+      </div>
+
+      <a href="javascript:void(0)" class="whatsapp-icon" id="whatsapp-icon">
+        <i class="bi bi-whatsapp"></i>
+      </a>
+
+      <!-- WhatsApp Chat Box -->
+      <div class="whatsapp-chatbox" id="whatsapp-chatbox">
+        <div class="chatbox-header">
+          <h4>Tanya Admin</h4>
+          <button class="close-chatbox" id="close-chatbox">&times;</button>
+        </div>
+        <div class="chatbox-body">
+          <div class="chatbox-message">
+            <p>Halo! Ada yang bisa kami bantu?</p>
+          </div>
+          <div class="chatbox-input">
+            <textarea
+              id="whatsapp-message"
+              placeholder="Ketik pesan Anda..."
+            ></textarea>
+            <button id="send-whatsapp" class="send-btn">Kirim</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+    />
+
+    <!-- Footer -->
+    <footer class="text-center py-4">
+      <div class="container">
+        <p class="mb-2">
+          &copy; 2025 MutuFestxKromosom - MUTU EDUTECH FEST. All rights
+          reserved.
+        </p>
+        <p class="mb-0">Contact: WhatsApp: 081324998277</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Matrix Animation
+      const canvas = document.getElementById("matrix");
+      const ctx = canvas.getContext("2d");
+
+      const setCanvasSize = () => {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      };
+      setCanvasSize();
+
+      const matrix =
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456789@#$%^&*()*&^%+-/~{[|`]}";
+      const matrixArray = matrix.split("");
+      const fontSize = 22;
+      let columns = canvas.width / fontSize;
+      const drops = [];
+
+      for (let x = 0; x < columns; x++) {
+        drops[x] = Math.floor((Math.random() * -canvas.height) / fontSize);
+      }
+
+      const initializeMatrix = () => {
+        ctx.fillStyle = "#0a192f";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.fillStyle = "#64ffda";
+        ctx.font = fontSize + "px monospace";
+        for (let i = 0; i < drops.length; i++) {
+          const text =
+            matrixArray[Math.floor(Math.random() * matrixArray.length)];
+          ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+        }
+      };
+
+      let frameCount = 0;
+      const drawMatrix = () => {
+        ctx.fillStyle = "rgba(10, 25, 47, 0.04)";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.fillStyle = "#64ffda";
+        ctx.font = fontSize + "px monospace";
+
+        if (frameCount++ % 3 === 0) {
+          for (let i = 0; i < drops.length; i++) {
+            const text =
+              matrixArray[Math.floor(Math.random() * matrixArray.length)];
+            ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+            if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+              drops[i] = 0;
+            }
+            drops[i]++;
+          }
+        }
+      };
+
+      function animate() {
+        drawMatrix();
+        requestAnimationFrame(animate);
+      }
+
+      initializeMatrix();
+      animate();
+
+      window.addEventListener("resize", () => {
+        setCanvasSize();
+        columns = canvas.width / fontSize;
+        for (let x = 0; x < columns; x++) {
+          drops[x] = Math.floor((Math.random() * -canvas.height) / fontSize);
+        }
+        initializeMatrix();
+      });
+
+      // Countdown Timer
+      const countdownDate = new Date("December 5, 2025 00:00:00").getTime();
+      const countdown = setInterval(function () {
+        const now = new Date().getTime();
+        const distance = countdownDate - now;
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor(
+          (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+        );
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        document.getElementById("days").innerHTML = days
+          .toString()
+          .padStart(2, "0");
+        document.getElementById("hours").innerHTML = hours
+          .toString()
+          .padStart(2, "0");
+        document.getElementById("minutes").innerHTML = minutes
+          .toString()
+          .padStart(2, "0");
+        document.getElementById("seconds").innerHTML = seconds
+          .toString()
+          .padStart(2, "0");
+
+        if (distance < 0) {
+          clearInterval(countdown);
+          document.getElementById("days").innerHTML = "00";
+          document.getElementById("hours").innerHTML = "00";
+          document.getElementById("minutes").innerHTML = "00";
+          document.getElementById("seconds").innerHTML = "00";
+        }
+      }, 1000);
+
+      // FAQ Toggle
+      function toggleFaq(element) {
+        const answer = element.nextElementSibling;
+        const icon = element.querySelector("span:last-child");
+        answer.classList.toggle("active");
+        icon.textContent = answer.classList.contains("active") ? "-" : "+";
+      }
+
+      // Smooth Scroll
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
+      // Hide WhatsApp button in hero section
+      window.addEventListener("scroll", function () {
+        const whatsappFloat = document.getElementById("whatsapp-float");
+        const heroSection = document.getElementById("home");
+
+        if (heroSection && whatsappFloat) {
+          const heroHeight = heroSection.offsetHeight;
+
+          if (window.scrollY < heroHeight - 100) {
+            whatsappFloat.style.opacity = "0";
+            whatsappFloat.style.pointerEvents = "none";
+          } else {
+            whatsappFloat.style.opacity = "1";
+            whatsappFloat.style.pointerEvents = "auto";
+          }
+        }
+      });
+
+      // WhatsApp Chat Box Functionality
+      document.addEventListener("DOMContentLoaded", function () {
+        const whatsappIcon = document.getElementById("whatsapp-icon");
+        const whatsappFloat = document.getElementById("whatsapp-float");
+        const whatsappChatbox = document.getElementById("whatsapp-chatbox");
+        const whatsappTooltip = document.getElementById("whatsapp-tooltip");
+        const closeChatbox = document.getElementById("close-chatbox");
+        const closeTooltip = document.getElementById("close-tooltip");
+        const sendWhatsapp = document.getElementById("send-whatsapp");
+        const whatsappMessage = document.getElementById("whatsapp-message");
+
+        // Set initial state - hide if in hero section
+        const heroSection = document.getElementById("home");
+        if (heroSection) {
+          const heroHeight = heroSection.offsetHeight;
+          if (window.scrollY < heroHeight - 100) {
+            whatsappFloat.style.opacity = "0";
+            whatsappFloat.style.pointerEvents = "none";
+          }
+        }
+
+        // Tampilkan tooltip setelah 2 detik jika tidak di hero section
+        setTimeout(function () {
+          if (
+            window.scrollY >= (heroSection ? heroSection.offsetHeight - 100 : 0)
+          ) {
+            whatsappTooltip.classList.add("show");
+          }
+        }, 2000);
+
+        // Tutup tooltip saat tombol close diklik
+        closeTooltip.addEventListener("click", function (e) {
+          e.stopPropagation();
+          whatsappTooltip.classList.remove("show");
+        });
+
+        // Buka chat box saat ikon WhatsApp diklik
+        whatsappIcon.addEventListener("click", function (e) {
+          e.preventDefault();
+          whatsappChatbox.style.display = "flex";
+          whatsappFloat.classList.add("no-animation"); // Hentikan animasi
+          whatsappTooltip.classList.remove("show"); // Sembunyikan tooltip
+        });
+
+        // Tutup chat box saat tombol close diklik
+        closeChatbox.addEventListener("click", function () {
+          whatsappChatbox.style.display = "none";
+          whatsappFloat.classList.remove("no-animation"); // Mulai animasi lagi
+        });
+
+        // Kirim pesan ke WhatsApp saat tombol send diklik
+        sendWhatsapp.addEventListener("click", function () {
+          const message = whatsappMessage.value.trim();
+
+          if (message) {
+            // Nomor WhatsApp admin
+            const phoneNumber = "6281324998277";
+
+            // Buat URL WhatsApp dengan pesan yang sudah diisi
+            const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
+              message
+            )}`;
+
+            // Buka WhatsApp di tab baru
+            window.open(whatsappUrl, "_blank");
+
+            // Kosongkan input pesan setelah dikirim
+            whatsappMessage.value = "";
+
+            // Tutup chat box
+            whatsappChatbox.style.display = "none";
+            whatsappFloat.classList.remove("no-animation"); // Mulai animasi lagi
+          }
+        });
+
+        // Tutup chatbox jika klik di luar chatbox
+        document.addEventListener("click", function (event) {
+          const isClickInsideFloat = whatsappFloat.contains(event.target);
+          const isClickInsideChatbox = whatsappChatbox.contains(event.target);
+
+          if (
+            !isClickInsideFloat &&
+            !isClickInsideChatbox &&
+            whatsappChatbox.style.display === "flex"
+          ) {
+            whatsappChatbox.style.display = "none";
+            whatsappFloat.classList.remove("no-animation");
+          }
+        });
+      });
+
+      // Hide WhatsApp button in hero section
+      window.addEventListener("scroll", function () {
+        const whatsappFloat = document.getElementById("whatsapp-float");
+        const whatsappTooltip = document.getElementById("whatsapp-tooltip");
+        const heroSection = document.getElementById("home");
+
+        if (heroSection && whatsappFloat) {
+          const heroHeight = heroSection.offsetHeight;
+
+          if (window.scrollY < heroHeight - 100) {
+            whatsappFloat.style.opacity = "0";
+            whatsappFloat.style.pointerEvents = "none";
+            whatsappTooltip.classList.remove("show"); // Sembunyikan tooltip
+          } else {
+            whatsappFloat.style.opacity = "1";
+            whatsappFloat.style.pointerEvents = "auto";
+            // Tampilkan tooltip setelah scroll keluar dari hero
+            setTimeout(function () {
+              whatsappTooltip.classList.add("show");
+            }, 500);
+          }
+        }
+      });
+
+      // Auto close navbar on mobile when link is clicked
+      document.addEventListener("DOMContentLoaded", function () {
+        const navLinks = document.querySelectorAll(".navbar-nav .nav-link");
+        const navbarCollapse = document.querySelector(".navbar-collapse");
+        const navbarToggler = document.querySelector(".navbar-toggler");
+
+        navLinks.forEach(function (link) {
+          link.addEventListener("click", function () {
+            // Check if navbar is expanded (mobile view)
+            if (navbarCollapse.classList.contains("show")) {
+              // Close the navbar
+              navbarToggler.click();
+            }
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
